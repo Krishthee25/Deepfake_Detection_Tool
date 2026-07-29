@@ -14,20 +14,20 @@ The project also includes an interactive Streamlit dashboard that allows users t
 
 ## Project Objectives
 
-- Detect whether a face image is Real or Fake.
-- Load and preprocess the deepfake face image dataset.
-- Analyze Real and Fake image distributions.
-- Perform image preprocessing and feature extraction.
-- Train a Machine Learning classification model.
-- Evaluate the performance of the trained model.
-- Compare actual and predicted classes.
-- Analyze model performance using evaluation metrics.
-- Save the trained Deepfake Detection model.
-- Develop an interactive Streamlit dashboard.
-- Allow users to upload a face image for prediction.
-- Display the predicted class as Real or Fake.
-- Display the prediction confidence score.
-- Provide a simple and user-friendly interface for deepfake detection.
+* Detect whether a face image is Real or Fake.
+* Load and preprocess the deepfake face image dataset.
+* Analyze Real and Fake image distributions.
+* Perform image preprocessing and feature extraction.
+* Train a Machine Learning classification model.
+* Evaluate the performance of the trained model.
+* Compare actual and predicted classes.
+* Analyze model performance using evaluation metrics.
+* Save the trained Deepfake Detection model.
+* Develop an interactive Streamlit dashboard.
+* Allow users to upload a face image for prediction.
+* Display the predicted class as Real or Fake.
+* Display the prediction confidence score.
+* Provide a simple and user-friendly interface for deepfake detection.
 
 ---
 
@@ -63,8 +63,9 @@ The Deepfake Detection Tool follows these steps:
 2. Each image is resized to a fixed size for consistent processing.
 3. Images are converted into numerical feature representations.
 4. Each image is assigned a label:
-   - `Real` → Genuine face image
-   - `Fake` → Deepfake or manipulated face image
+
+   * `Real` → Genuine face image
+   * `Fake` → Deepfake or manipulated face image
 5. The processed dataset is divided into training and testing sets.
 6. A Machine Learning classification model is trained using the training images.
 7. The trained model is evaluated using the test dataset.
@@ -82,18 +83,18 @@ The project uses Machine Learning techniques for binary image classification.
 
 The classification task consists of two classes:
 
-- **Real**
-- **Fake**
+* **Real**
+* **Fake**
 
 The model is trained to identify patterns and visual characteristics that help distinguish real face images from deepfake face images.
 
 The trained model is evaluated using the following performance metrics:
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
+* Accuracy
+* Precision
+* Recall
+* F1-Score
+* Confusion Matrix
 
 These evaluation metrics help measure how effectively the model identifies Real and Fake face images.
 
@@ -103,15 +104,15 @@ These evaluation metrics help measure how effectively the model identifies Real 
 
 The project includes data analysis and visualizations for:
 
-- Real and Fake image distribution
-- Dataset class distribution
-- Sample Real images
-- Sample Fake images
-- Image preprocessing results
-- Model performance
-- Confusion Matrix
-- Classification performance
-- Prediction results
+* Real and Fake image distribution
+* Dataset class distribution
+* Sample Real images
+* Sample Fake images
+* Image preprocessing results
+* Model performance
+* Confusion Matrix
+* Classification performance
+* Prediction results
 
 The generated visualizations are stored in the `images` folder.
 
@@ -123,8 +124,8 @@ These visualizations help understand the dataset and analyze the performance of 
 
 This project uses a face image dataset containing two classes:
 
-- `fake`
-- `real`
+* `fake`
+* `real`
 
 The dataset is used to train and evaluate the Deepfake Detection Tool.
 
@@ -132,8 +133,8 @@ The images in the dataset are organized into separate folders based on their cla
 
 ### Dataset Classes
 
-- `Real` → Represents genuine or authentic face images.
-- `Fake` → Represents deepfake or manipulated face images.
+* `Real` → Represents genuine or authentic face images.
+* `Fake` → Represents deepfake or manipulated face images.
 
 ### Dataset Source
 
@@ -141,9 +142,9 @@ The images in the dataset are organized into separate folders based on their cla
 
 https://www.kaggle.com/datasets/vijaydevane/deepfake-detection-challenge-dataset-face-images
 
-The dataset page provides the face images organized into `fake` and `real` folders.
+The dataset contains face images organized into `fake` and `real` folders.
 
-The dataset contains 1,530 files and is listed with an Apache 2.0 license on Kaggle. :contentReference[oaicite:1]{index=1}
+The dataset contains 1,530 files and is listed with an Apache 2.0 license on Kaggle.
 
 ### Dataset Folder Structure
 
@@ -161,7 +162,7 @@ data/
     ├── real_image_1.jpg
     ├── real_image_2.jpg
     └── ...
-````
+```
 
 The dataset is not included directly in this GitHub repository because large datasets can increase repository size.
 
@@ -254,7 +255,7 @@ Deepfake_Detection_Tool/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Krishthee25/Deepfake_Detection_Tool.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -273,7 +274,7 @@ pip install -r requirements.txt
 
 Download the dataset from Kaggle:
 
-[https://www.kaggle.com/datasets/vijaydevane/deepfake-detection-challenge-dataset-face-images](https://www.kaggle.com/datasets/vijaydevane/deepfake-detection-challenge-dataset-face-images)
+https://www.kaggle.com/datasets/vijaydevane/deepfake-detection-challenge-dataset-face-images
 
 Extract the downloaded dataset and place the `fake` and `real` folders inside the `data` directory.
 
@@ -366,7 +367,7 @@ If the model predicts the uploaded image as **Fake**, the image is classified as
 
 The system provides a confidence score along with the prediction result.
 
-> Note: The prediction is a Machine Learning-based classification result and should not be considered absolute proof that an image is genuine or manipulated.
+> **Note:** The prediction is a Machine Learning-based classification result and should not be considered absolute proof that an image is genuine or manipulated.
 
 ---
 
@@ -413,7 +414,4 @@ The system provides a confidence score along with the prediction result.
 
 This project is developed for educational and project purposes.
 
-The dataset is obtained from Kaggle and users should refer to the dataset source page for the applicable dataset license and usage terms.
-
-```
-
+The dataset is obtained from Kaggle, and users should refer to the dataset source page for the applicable dataset license and usage terms.
